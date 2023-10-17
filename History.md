@@ -5,3 +5,5 @@
 [JTN-3: configure jest](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/3)
 
 [JTN-4: configure pipeline](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/4)
+
+[JTN-5: configure linter](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/6)
