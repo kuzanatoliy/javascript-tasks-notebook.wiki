@@ -1,6 +1,6 @@
 [JTN-1: add first task](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/1)
 
-[JTN-2: configure quality gates (prettier, commitlint, husky)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/2)
+[JTN-2: configure quality gates (prettier, commitlint, husky)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/2) - Done
 
 [JTN-3: configure jest](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/3)
 
