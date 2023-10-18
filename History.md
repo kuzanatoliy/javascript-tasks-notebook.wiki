@@ -1,9 +1,9 @@
-[JTN-1: add first task](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/1)
+[JTN-1: add first task](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/1) - Done
 
 [JTN-2: configure quality gates (prettier, commitlint, husky)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/2) - Done
 
-[JTN-3: configure jest](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/3)
+[JTN-3: configure jest](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/3) - Done
 
-[JTN-4: configure pipeline](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/4)
+[JTN-4: configure pipeline](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/4) - Done
 
 [JTN-5: configure linter](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/6)
