@@ -7,3 +7,7 @@
 [JTN-4: configure pipeline](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/4) - Done
 
 [JTN-5: configure linter](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/6)
+
+[JTN-6: test description](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/12) - Done
+
+[JTN-7: Fix title for](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/13) - Done
