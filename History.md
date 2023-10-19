@@ -10,4 +10,4 @@
 
 [JTN-6: test description](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/12) - Done
 
-[JTN-7: Fix title for](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/13) - Done
+[JTN-7: fix title for 1879 tests docs](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/13) - Done
