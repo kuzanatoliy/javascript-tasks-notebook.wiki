@@ -14,4 +14,4 @@
 
 [JTN-8: add branch cleaning pipeline](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/18) - Done
 
-[JTN-9: update dependencies (2024)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/20)
+[JTN-9: update dependencies (2024)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/20) - Done
