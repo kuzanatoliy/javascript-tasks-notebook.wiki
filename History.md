@@ -17,3 +17,7 @@
 [JTN-9: update dependencies (2024)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/20) - Done
 
 [JTN-10: turn on complexity eslint rule with 15 value](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/22) - Done
+
+[JTN-11: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/25) - Done
+
+[JTN-12: add description of project scripts and rules for commits](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/27)
