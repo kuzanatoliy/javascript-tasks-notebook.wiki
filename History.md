@@ -20,4 +20,4 @@
 
 [JTN-11: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/25) - Done
 
-[JTN-12: add description of project scripts and rules for commits](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/27)
+[JTN-12: add description of project scripts and rules for commits](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/27) - Done
