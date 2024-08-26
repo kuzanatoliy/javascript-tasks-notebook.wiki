@@ -22,5 +22,5 @@
 
 [JTN-12: add description of project scripts and rules for commits](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/27) - Done
 
-[JTN-13: add pipeline for version updates](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/29)
+[JTN-13: add pipeline for version updates](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/29) - Done
 
