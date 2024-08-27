@@ -24,3 +24,4 @@
 
 [JTN-13: add pipeline for version updates](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/29) - Done
 
+[JTN-14: need to use only manual run of version updates](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/32)
