@@ -24,4 +24,9 @@
 
 [JTN-13: add pipeline for version updates](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/29) - Done
 
-[JTN-14: need to use only manual run of version updates](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/32)
+[JTN-14: need to use only manual run of version updates](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/32) - Done
+
+[JTN-15: update dependencies](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/34)
+
+[JTN-16: use permissions in pipelines](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/35)
+
