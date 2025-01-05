@@ -30,3 +30,4 @@
 
 [JTN-16: use permissions in pipelines](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/35)
 
+[JTN-17: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/36)
