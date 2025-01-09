@@ -26,8 +26,8 @@
 
 [JTN-14: need to use only manual run of version updates](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/32) - Done
 
-[JTN-15: update dependencies](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/34)
+[JTN-15: update dependencies](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/34) - Done
 
-[JTN-16: use permissions in pipelines](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/35)
+[JTN-16: use permissions in pipelines](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/35) - Done
 
-[JTN-17: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/36)
+[JTN-17: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/36) - Done
