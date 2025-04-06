@@ -31,3 +31,7 @@
 [JTN-16: use permissions in pipelines](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/35) - Done
 
 [JTN-17: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/36) - Done
+
+[JTN-18: interview experience - add debounce function implementation](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/38)
+
+[JTN-19: implement high level promice functions (All, Any, etc.)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/39)
