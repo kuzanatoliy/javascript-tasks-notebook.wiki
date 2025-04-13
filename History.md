@@ -34,4 +34,4 @@
 
 [JTN-18: interview experience - add debounce function implementation](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/38) - Done
 
-[JTN-19: implement high level promice functions (All, Any, etc.)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/39)
+[JTN-19: implement high level promice functions (All, Any, etc.)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/39) - Done
