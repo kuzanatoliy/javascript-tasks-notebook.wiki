@@ -37,3 +37,6 @@
 [JTN-19: implement high level promice functions (All, Any, etc.)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/39) - Done
 
 [JTN-20: stabilize cleaning pipeline](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/42) - Done
+
+[JTN-21: 2026 year infrastructure update](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/44)
+
