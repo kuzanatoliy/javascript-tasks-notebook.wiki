@@ -81,10 +81,10 @@
 * [JTN-59: implement srtedIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/82)
 * [JTN-60: implement sortedIndexBy function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/83)
 * [JTN-61: implement sortedIndexOf function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/84)
-* [JTN-62: implement srtedLastIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/85)
+* [JTN-62: implement sortedLastIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/85)
+* [JTN-63: implement sortedLastIndexBy function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/86)
+* [JTN-64: implement sortedLastIndexOf function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/87)
 
-* [JTN-22: implement custom ladash helpers](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/86)
-* [JTN-22: implement custom ladash helpers](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/87)
 * [JTN-22: implement custom ladash helpers](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/88)
 * [JTN-22: implement custom ladash helpers](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/89)
 * [JTN-22: implement custom ladash helpers](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/90)
