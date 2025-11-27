@@ -149,6 +149,8 @@
 * [JTN-137: implement delay function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/110)
 * [JTN-138: implement flip function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/111)
 * [JTN-139: implement memoize function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/112)
+
+
 * [JTN-126: implement now function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/113)
 * [JTN-126: implement now function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/114)
 * [JTN-126: implement now function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/115)
