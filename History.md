@@ -143,6 +143,7 @@
 * [JTN-132: implement curry function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/145)
 
 [JTN-133: implement custom ladash helpers (Part 2)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/146)
+
 * [JTN-134: implement curryRight function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/147)
 * [JTN-135: implement debounce function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/148)
 * [JTN-136: implement defer function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/149)
