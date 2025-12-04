@@ -245,7 +245,7 @@
 * [JTN-232: implement defaultsDeep function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/245)
 * [JTN-233: implement entries function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/246)
 
-[JTN-234: implement custom ladash helpers (Part 2)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/247)
+[JTN-234: implement custom ladash helpers (Part 3)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/247)
 
 * [JTN-235: implement entriesIn function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/248)
 * [JTN-236: implement extend function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/249)
