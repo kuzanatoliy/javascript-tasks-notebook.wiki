@@ -40,11 +40,11 @@
 
 [JTN-21: 2026 year infrastructure update](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/44)
 
-[JTN-22: implement custom ladash helpers](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/45)
-* [JTN-23: implement chunk function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/46)
-* [JTN-24: implement compact function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/47)
-* [JTN-25: implement concat function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/48)
-* [JTN-26: implement difference function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/49)
+[JTN-22: implement custom ladash helpers](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/45) - In progress
+* [JTN-23: implement chunk function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/46) - Done
+* [JTN-24: implement compact function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/47) - Done
+* [JTN-25: implement concat function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/48) - Done
+* [JTN-26: implement difference function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/49) - Done
 * [JTN-27: implement differenceBy function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/50)
 * [JTN-28: implement differenceWith function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/51)
 * [JTN-29: implement drop function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/52)
