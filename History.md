@@ -38,7 +38,7 @@
 
 [JTN-20: stabilize cleaning pipeline](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/42) - Done
 
-[JTN-21: 2026 year infrastructure update](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/44)
+[JTN-21: 2026 year infrastructure update](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/44) - Done
 
 [JTN-22: implement custom ladash helpers](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/45) - In progress
 * [JTN-23: implement chunk function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/46) - Done
