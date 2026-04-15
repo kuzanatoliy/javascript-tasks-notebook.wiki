@@ -45,15 +45,15 @@
 * [JTN-24: implement compact function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/47) - Done
 * [JTN-25: implement concat function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/48) - Done
 * [JTN-26: implement difference function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/49) - Done
-* [JTN-27: implement differenceBy function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/50)
-* [JTN-28: implement differenceWith function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/51)
-* [JTN-29: implement drop function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/52)
-* [JTN-30: implement dropRight function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/53)
+* [JTN-27: implement differenceBy function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/50) - Done
+* [JTN-28: implement differenceWith function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/51) - Done
+* [JTN-29: implement drop function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/52) - Done
+* [JTN-30: implement dropRight function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/53) - Done
 * [JTN-31: implement dropRightWhile function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/54)
 * [JTN-32: implement dropWhile function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/55)
-* [JTN-33: implement fill function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/56)
-* [JTN-34: implement findIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/57)
-* [JTN-35: implement findLastIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/58)
+* [JTN-33: implement fill function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/56) - Done
+* [JTN-34: implement findIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/57) - Done
+* [JTN-35: implement findLastIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/58) - Done
 * [JTN-36: implement first function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/59)
 * [JTN-37: implement flatten function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/60)
 * [JTN-38: implement flattenDeep function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/61)
@@ -145,7 +145,7 @@
 [JTN-133: implement custom ladash helpers (Part 2)](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/146)
 
 * [JTN-134: implement curryRight function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/147)
-* [JTN-135: implement debounce function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/148)
+* [JTN-135: implement debounce function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/148) - Done
 * [JTN-136: implement defer function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/149)
 * [JTN-137: implement delay function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/150)
 * [JTN-138: implement flip function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/151)
@@ -158,7 +158,7 @@
 * [JTN-145: implement rearg function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/158)
 * [JTN-146: implement rest function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/159)
 * [JTN-147: implement spread function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/160)
-* [JTN-148: implement throttle function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/161)
+* [JTN-148: implement throttle function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/161) - Done
 * [JTN-149: implement unary function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/162)
 * [JTN-150: implement wrap function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/163)
 * [JTN-151: implement castArray function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/164)
