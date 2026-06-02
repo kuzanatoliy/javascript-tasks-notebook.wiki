@@ -50,7 +50,7 @@
 * [JTN-29: implement drop function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/52) - Done
 * [JTN-30: implement dropRight function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/53) - Done
 * [JTN-31: implement dropRightWhile function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/54)
-* [JTN-32: implement dropWhile function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/55)
+* [JTN-32: implement dropWhile function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/55) - Done
 * [JTN-33: implement fill function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/56) - Done
 * [JTN-34: implement findIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/57) - Done
 * [JTN-35: implement findLastIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/58) - Done
