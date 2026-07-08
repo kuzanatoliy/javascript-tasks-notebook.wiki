@@ -49,19 +49,19 @@
 * [JTN-28: implement differenceWith function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/51) - Done
 * [JTN-29: implement drop function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/52) - Done
 * [JTN-30: implement dropRight function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/53) - Done
-* [JTN-31: implement dropRightWhile function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/54)
+* [JTN-31: implement dropRightWhile function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/54) - Done
 * [JTN-32: implement dropWhile function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/55) - Done
 * [JTN-33: implement fill function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/56) - Done
 * [JTN-34: implement findIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/57) - Done
 * [JTN-35: implement findLastIndex function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/58) - Done
-* [JTN-36: implement first function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/59)
-* [JTN-37: implement flatten function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/60)
-* [JTN-38: implement flattenDeep function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/61)
-* [JTN-39: implement flattenDepth function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/62)
-* [JTN-40: implement fromPairs function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/63)
-* [JTN-41: implement head function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/64)
-* [JTN-42: implement indexOf function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/65)
-* [JTN-43: implement initial function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/66)
+* [JTN-36: implement first function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/59) - Done
+* [JTN-37: implement flatten function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/60) - Done
+* [JTN-38: implement flattenDeep function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/61) - Done
+* [JTN-39: implement flattenDepth function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/62) - Done
+* [JTN-40: implement fromPairs function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/63) - Done
+* [JTN-41: implement head function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/64) - Done
+* [JTN-42: implement indexOf function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/65) - Done
+* [JTN-43: implement initial function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/66) - Done
 * [JTN-44: implement intersection function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/67)
 * [JTN-45: implement intersectionBy function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/68)
 * [JTN-46: implement intersectionWith function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/69)
