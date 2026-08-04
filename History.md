@@ -62,11 +62,11 @@
 * [JTN-41: implement head function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/64) - Done
 * [JTN-42: implement indexOf function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/65) - Done
 * [JTN-43: implement initial function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/66) - Done
-* [JTN-44: implement intersection function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/67)
-* [JTN-45: implement intersectionBy function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/68)
-* [JTN-46: implement intersectionWith function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/69)
-* [JTN-47: implement join function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/70)
-* [JTN-48: implement last function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/71)
+* [JTN-44: implement intersection function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/67) - Done
+* [JTN-45: implement intersectionBy function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/68) - Done
+* [JTN-46: implement intersectionWith function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/69) - Done
+* [JTN-47: implement join function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/70) - Done
+* [JTN-48: implement last function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/71) - Done
 * [JTN-49: implement lastIndexOf function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/72)
 * [JTN-50: implement nth function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/73)
 * [JTN-51: implement pull function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/74)
