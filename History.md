@@ -352,4 +352,4 @@
 * [JTN-266: implement toPath function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/351)
 * [JTN-267: implement uniqueId function](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/352)
 
-[JTN-268: migrate eslint to 9+](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/353)
+[JTN-268: migrate eslint to 9+](https://github.com/kuzanatoliy/javascript-tasks-notebook/issues/353) - Done
